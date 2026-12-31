@@ -1,0 +1,33 @@
+{
+  "variable": "pr",
+  "historical": {
+    "files": "../inputs/pr_historical.nc",
+    "years": [
+      1981,
+      2014
+    ]
+  },
+  "reference": {
+    "files": "../inputs/ERA5_daily_tp.nc",
+    "name": "tp",
+    "years": [
+      1981,
+      2014
+    ]
+  },
+  "future": {
+    "ssp245": "../inputs/pr_ssp245.nc"
+  },
+  "bbox": [
+    73,
+    17,
+    136,
+    54
+  ],
+  "tile": 12,
+  "trend_scope": "none",
+  "options": {
+    "rain_cap": 400
+  },
+  "output": "../results/pr_run01"
+}

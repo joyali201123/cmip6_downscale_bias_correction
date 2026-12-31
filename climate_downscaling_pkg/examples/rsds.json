@@ -1,0 +1,33 @@
+{
+  "variable": "rsds",
+  "historical": {
+    "files": "../inputs/rsds_historical.nc",
+    "years": [
+      1981,
+      2014
+    ]
+  },
+  "reference": {
+    "files": "../inputs/ERA5_daily_ssrd.nc",
+    "name": "ssrd",
+    "years": [
+      1981,
+      2014
+    ]
+  },
+  "future": {
+    "ssp245": "../inputs/rsds_ssp245.nc"
+  },
+  "bbox": [
+    73,
+    17,
+    136,
+    54
+  ],
+  "tile": 12,
+  "trend_scope": "regional",
+  "options": {
+    "tail": "constant"
+  },
+  "output": "../results/rsds_run01"
+}

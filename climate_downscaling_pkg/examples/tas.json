@@ -1,0 +1,31 @@
+{
+  "variable": "tas",
+  "historical": {
+    "files": "../inputs/tas_historical.nc",
+    "years": [
+      1981,
+      2014
+    ]
+  },
+  "reference": {
+    "files": "../inputs/ERA5_daily_t2m.nc",
+    "name": "t2m",
+    "years": [
+      1981,
+      2014
+    ]
+  },
+  "future": {
+    "ssp245": "../inputs/tas_ssp245.nc"
+  },
+  "bbox": [
+    73,
+    17,
+    136,
+    54
+  ],
+  "tile": 12,
+  "trend_scope": "none",
+  "options": {},
+  "output": "../results/tas_run01"
+}

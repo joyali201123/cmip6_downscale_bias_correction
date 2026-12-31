@@ -1,0 +1,10 @@
+{
+  "variable": "sfcWind",
+  "historical": "model.nc",
+  "reference": "reference.nc",
+  "future": {
+    "ssp245": "ssp245.nc"
+  },
+  "tile": 3,
+  "output": "results_sfcWind"
+}

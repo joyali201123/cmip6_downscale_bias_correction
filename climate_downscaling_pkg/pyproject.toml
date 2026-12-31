@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "climate-downscaling-gba"
+version = "0.1.0"
+description = "Bilinear daily climate regridding and GBA-style bias correction"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2", "xarray>=2023.1", "netCDF4>=1.6", "cftime>=1.6"]
+
+[project.scripts]
+climate-gba = "climate_downscaling.__main__:main"
+
+[tool.setuptools]
+packages = ["climate_downscaling"]
